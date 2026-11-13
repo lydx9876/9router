@@ -151,6 +151,9 @@ import p151 from "./uc-web.js";
 import p152 from "./runcrate.js";
 import p153 from "./nace.js";
 import p156 from "./sensenova-intl.js";
+import p157 from "./synthetic.js";
+import p158 from "./opendesign-go.js";
+import p159 from "./deeprelay.js";
 export default [
   p0,
   p1,
@@ -301,5 +304,8 @@ export default [
   p154,
   p155,
   p156,
+  p157,
+  p158,
+  p159,
   pTraeIntl,
 ];
